@@ -1,4 +1,4 @@
-<img width="959" height="464" alt="image" src="https://github.com/user-attachments/assets/4ef7feaa-27cb-48e3-a0ef-ab113784a8c7" /># Ex.No.7- SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
+# Ex.No.7- SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
